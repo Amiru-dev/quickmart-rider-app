@@ -11,6 +11,16 @@ Android delivery partner application for QuickMart (`com.sparkflow.quickmart.rid
 - **Earnings & Analytics**: View earnings breakdown, charts, and request withdrawals.
 - **Notifications & Connectivity**: Firebase Cloud Messaging (FCM) push notifications and offline/no-internet detection.
 
+## Screenshots
+
+| Onboarding | Rider Dashboard | Delivery Details |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/onboarding.png" width="220" alt="Onboarding" /> | <img src="docs/screenshots/dashboard.png" width="220" alt="Rider Dashboard" /> | <img src="docs/screenshots/delivery_details.png" width="220" alt="Delivery Details" /> |
+
+| Live Navigation | Delivery History | Earnings Overview |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/navigation.png" width="260" alt="Live Navigation" /> | <img src="docs/screenshots/deliveries.png" width="220" alt="Delivery History" /> | <img src="docs/screenshots/earnings.png" width="220" alt="Earnings Overview" /> |
+
 ## Tech Stack
 
 - **Language**: Java 17
