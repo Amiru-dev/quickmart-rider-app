@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+
+    <ImageView android:id="@+id/iv_product"
+        android:layout_width="48dp" android:layout_height="48dp"
+        android:scaleType="centerCrop"
+        android:background="@drawable/bg_rounded_8"
+        android:layout_marginEnd="12dp"
+        android:contentDescription="Product"/>
+
+    <TextView android:id="@+id/tv_name"
+        android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_weight="1" android:textSize="14sp"
+        android:textColor="@color/color_text_primary"/>
+
+    <TextView android:id="@+id/tv_qty"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textSize="13sp" android:textColor="@color/color_text_secondary"
+        android:layout_marginEnd="12dp"/>
+
+    <TextView android:id="@+id/tv_price"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textSize="14sp" android:textStyle="bold" android:textColor="@color/color_primary"/>
+</LinearLayout>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary Orange Brand Colors — same in both modes -->
+    <color name="color_primary">#FF6B35</color>
+    <color name="color_primary_dark">#E84E1B</color>
+    <color name="color_primary_light">#FF8C5A</color>
+    <color name="color_accent">#FFB347</color>
+    <color name="color_primary_10">#1AFF6B35</color>
+    <color name="color_primary_20">#33FF6B35</color>
+
+    <!-- Background / Surface — overridden in values-night -->
+    <color name="color_background">#F8F9FA</color>
+    <color name="color_surface">#FFFFFF</color>
+    <color name="color_surface_variant">#F3F4F6</color>
+    <color name="color_card">#FFFFFF</color>
+
+    <!-- Tinted card backgrounds — overridden in values-night -->
+    <color name="color_primary_very_light">#FFF0EB</color>
+    <color name="color_success_light">#D1FAE5</color>
+    <color name="color_warning_light">#FEF3C7</color>
+    <color name="color_error_light">#FEE2E2</color>
+    <color name="color_info_light">#DBEAFE</color>
+
+    <!-- Text — overridden in values-night -->
+    <color name="color_text_primary">#1A1A2E</color>
+    <color name="color_text_secondary">#6B7280</color>
+    <color name="color_text_hint">#9CA3AF</color>
+    <color name="color_text_on_primary">#FFFFFF</color>
+
+    <!-- Dividers / Borders — overridden in values-night -->
+    <color name="color_divider">#E5E7EB</color>
+    <color name="color_border">#D1D5DB</color>
+    <color name="color_card_shadow">#1A000000</color>
+
+    <!-- Status Colors — same in both modes -->
+    <color name="color_success">#10B981</color>
+    <color name="color_warning">#F59E0B</color>
+    <color name="color_error">#EF4444</color>
+    <color name="color_info">#3B82F6</color>
+
+    <!-- Status Chip text/bg — same in both modes -->
+    <color name="color_pending_bg">#FEF3C7</color>
+    <color name="color_pending_text">#D97706</color>
+    <color name="color_active_bg">#DBEAFE</color>
+    <color name="color_active_text">#1D4ED8</color>
+    <color name="color_delivered_bg">#D1FAE5</color>
+    <color name="color_delivered_text">#059669</color>
+    <color name="color_cancelled_bg">#FEE2E2</color>
+    <color name="color_cancelled_text">#DC2626</color>
+
+    <!-- Always-transparent -->
+    <color name="color_transparent">#00000000</color>
+    <color name="color_overlay">#80000000</color>
+
+    <!-- Bottom Nav — overridden in values-night for unselected -->
+    <color name="color_nav_selected">#FF6B35</color>
+    <color name="color_nav_unselected">#9CA3AF</color>
+
+    <!-- Online/Offline -->
+    <color name="color_online">#10B981</color>
+    <color name="color_offline">#6B7280</color>
+
+    <!-- Gradient endpoints for drawables -->
+    <color name="gradient_start">#FF6B35</color>
+    <color name="gradient_end">#FF8C5A</color>
+
+</resources>

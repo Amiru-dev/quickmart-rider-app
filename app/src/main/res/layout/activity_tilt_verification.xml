@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/color_background"
+    android:padding="40dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🤖 Human Verification"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/color_text_primary"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Prove you're human by tilting your phone"
+        android:textSize="14sp"
+        android:textColor="@color/color_text_secondary"
+        android:gravity="center"
+        android:layout_marginBottom="40dp"/>
+
+    <ImageView
+        android:id="@+id/iv_phone"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/ic_smartphone"
+        android:contentDescription="Phone"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:id="@+id/tv_instruction"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tilt phone LEFT"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/color_primary"
+        android:gravity="center"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:id="@+id/tv_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hold for 1 second..."
+        android:textSize="14sp"
+        android:textColor="@color/color_text_secondary"
+        android:gravity="center"
+        android:layout_marginBottom="32dp"/>
+
+    <ProgressBar
+        android:id="@+id/progress_bar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="12dp"
+        android:progressTint="@color/color_primary"
+        android:progressBackgroundTint="@color/color_divider"
+        android:progress="0"
+        android:max="100"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="32dp"
+        android:gravity="center">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="◀ LEFT" android:textSize="16sp"
+            android:textColor="@color/color_primary" android:textStyle="bold"/>
+        <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="RIGHT ▶" android:textSize="16sp"
+            android:textColor="@color/color_primary" android:textStyle="bold"/>
+    </LinearLayout>
+
+</LinearLayout>

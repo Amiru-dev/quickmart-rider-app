@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- ============================================ -->
+    <!-- QuickMart Rider - Splash Logo                -->
+    <!-- White circular background + Orange icon      -->
+    <!-- ============================================ -->
+
+    <!-- === WHITE CIRCULAR BACKGROUND === -->
+
+    <!-- Outer subtle shadow ring -->
+    <path
+        android:fillAlpha="0.04"
+        android:fillColor="#000000"
+        android:pathData="M100,100 m-96,0 a96,96 0,1 1,192 0 a96,96 0,1 1,-192 0" />
+
+    <!-- Main white circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,100 m-90,0 a90,90 0,1 1,180 0 a90,90 0,1 1,-180 0" />
+
+    <!-- Subtle inner border ring -->
+    <path
+        android:fillAlpha="0.08"
+        android:fillColor="#FF6D00"
+        android:pathData="M100,100 m-88,0 a88,88 0,1 1,176 0 a88,88 0,1 1,-176 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,100 m-85,0 a85,85 0,1 1,170 0 a85,85 0,1 1,-170 0" />
+
+
+    <!-- ================================================ -->
+    <!--         ORANGE FOREGROUND ELEMENTS               -->
+    <!-- ================================================ -->
+
+
+    <!-- === SPEED LINES === -->
+
+    <path
+        android:fillAlpha="0.7"
+        android:fillColor="#FF6D00"
+        android:pathData="M30,88 L46,88 L46,90 L30,90 Z" />
+
+    <path
+        android:fillAlpha="0.5"
+        android:fillColor="#FF6D00"
+        android:pathData="M27,95 L44,95 L44,96.8 L27,96.8 Z" />
+
+    <path
+        android:fillAlpha="0.35"
+        android:fillColor="#FF6D00"
+        android:pathData="M32,102 L46,102 L46,103.5 L32,103.5 Z" />
+
+
+    <!-- === REAR WHEEL === -->
+
+    <!-- Outer tire -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M62,126 m-14,0 a14,14 0,1 1,28 0 a14,14 0,1 1,-28 0" />
+
+    <!-- Inner tire -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M62,126 m-10.5,0 a10.5,10.5 0,1 1,21 0 a10.5,10.5 0,1 1,-21 0" />
+
+    <!-- Rim ring -->
+    <path
+        android:fillAlpha="0.2"
+        android:fillColor="#FFFFFF"
+        android:pathData="M62,126 m-9,0 a9,9 0,1 1,18 0 a9,9 0,1 1,-18 0" />
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M62,126 m-7.5,0 a7.5,7.5 0,1 1,15 0 a7.5,7.5 0,1 1,-15 0" />
+
+    <!-- Hub -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62,126 m-4,0 a4,4 0,1 1,8 0 a4,4 0,1 1,-8 0" />
+
+    <!-- Hub center -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M62,126 m-1.8,0 a1.8,1.8 0,1 1,3.6 0 a1.8,1.8 0,1 1,-3.6 0" />
+
+    <!-- Spokes -->
+    <path
+        android:fillAlpha="0.3"
+        android:fillColor="#FFFFFF"
+        android:pathData="M61.7,116 L62.3,116 L62.3,136 L61.7,136 Z" />
+    <path
+        android:fillAlpha="0.3"
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,125.7 L72,125.7 L72,126.3 L52,126.3 Z" />
+
+
+    <!-- === FRONT WHEEL === -->
+
+    <!-- Outer tire -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M140,126 m-14,0 a14,14 0,1 1,28 0 a14,14 0,1 1,-28 0" />
+
+    <!-- Inner tire -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M140,126 m-10.5,0 a10.5,10.5 0,1 1,21 0 a10.5,10.5 0,1 1,-21 0" />
+
+    <!-- Rim ring -->
+    <path
+        android:fillAlpha="0.2"
+        android:fillColor="#FFFFFF"
+        android:pathData="M140,126 m-9,0 a9,9 0,1 1,18 0 a9,9 0,1 1,-18 0" />
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M140,126 m-7.5,0 a7.5,7.5 0,1 1,15 0 a7.5,7.5 0,1 1,-15 0" />
+
+    <!-- Hub -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M140,126 m-4,0 a4,4 0,1 1,8 0 a4,4 0,1 1,-8 0" />
+
+    <!-- Hub center -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M140,126 m-1.8,0 a1.8,1.8 0,1 1,3.6 0 a1.8,1.8 0,1 1,-3.6 0" />
+
+    <!-- Spokes -->
+    <path
+        android:fillAlpha="0.3"
+        android:fillColor="#FFFFFF"
+        android:pathData="M139.7,116 L140.3,116 L140.3,136 L139.7,136 Z" />
+    <path
+        android:fillAlpha="0.3"
+        android:fillColor="#FFFFFF"
+        android:pathData="M130,125.7 L150,125.7 L150,126.3 L130,126.3 Z" />
+
+
+    <!-- === FENDERS === -->
+
+    <!-- Rear fender -->
+    <path
+        android:fillColor="#FF8F00"
+        android:pathData="M50,114 Q62,108 74,114 L72,116 Q62,111 52,116 Z" />
+
+    <!-- Front fender -->
+    <path
+        android:fillColor="#FF8F00"
+        android:pathData="M128,114 Q140,108 152,114 L150,116 Q140,111 130,116 Z" />
+
+
+    <!-- === VEHICLE BODY === -->
+
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="
+            M68,118
+            L65,102
+            L78,97
+            L120,97
+            L135,102
+            L132,118
+            Q128,122 124,118
+            L78,118
+            Q74,122 68,118
+            Z" />
+
+    <!-- Body highlight -->
+    <path
+        android:fillAlpha="0.5"
+        android:fillColor="#FF8F00"
+        android:pathData="M76,98 L124,98 L122,102 L78,102 Z" />
+
+    <!-- Body stripe -->
+    <path
+        android:fillAlpha="0.3"
+        android:fillColor="#E65100"
+        android:pathData="M70,109 L130,109 L130,111.5 L70,111.5 Z" />
+
+
+    <!-- === SEAT === -->
+
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M80,96 L120,96 Q124,96 122,92 L118,86 L82,86 L78,92 Q76,96 80,96 Z" />
+
+    <!-- Seat highlight -->
+    <path
+        android:fillAlpha="0.45"
+        android:fillColor="#FF8F00"
+        android:pathData="M85,88 L115,88 L113,93 L87,93 Z" />
+
+
+    <!-- === HANDLEBAR STEM === -->
+
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M120,97 L127,82 L129.5,83 L122.5,97 Z" />
+
+
+    <!-- === HANDLEBAR === -->
+
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M118,78 L140,78 Q143,78 143,81 L143,82.5 Q143,85.5 140,85.5 L118,85.5 Q115,85.5 115,82.5 L115,81 Q115,78 118,78 Z" />
+
+    <!-- Left grip -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M116,77 L120,77 L120,86.5 L116,86.5 Z" />
+
+    <!-- Right grip -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M138,77 L142,77 L142,86.5 L138,86.5 Z" />
+
+
+    <!-- === HEADLIGHT === -->
+
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M136,98 Q142,96 142,102 Q142,108 136,106 Z" />
+
+    <!-- Glow -->
+    <path
+        android:fillAlpha="0.25"
+        android:fillColor="#FFCA28"
+        android:pathData="M140,95 Q148,92 148,102 Q148,112 140,109 Z" />
+
+
+    <!-- === DELIVERY BOX === -->
+
+    <!-- Box body -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M54,46 L108,46 Q111,46 111,49 L111,84 Q111,87 108,87 L54,87 Q51,87 51,84 L51,49 Q51,46 54,46 Z" />
+
+    <!-- Box lid -->
+    <path
+        android:fillColor="#FF8F00"
+        android:pathData="M52,46 L110,46 Q112.5,46 112.5,43.5 L112.5,40.5 Q112.5,38 110,38 L52,38 Q49.5,38 49.5,40.5 L49.5,43.5 Q49.5,46 52,46 Z" />
+
+    <!-- Lid highlight -->
+    <path
+        android:fillAlpha="0.4"
+        android:fillColor="#FFA000"
+        android:pathData="M54,39 L108,39 L108,41 L54,41 Z" />
+
+    <!-- Box lid handle -->
+    <path
+        android:fillAlpha="0.4"
+        android:fillColor="#E65100"
+        android:pathData="M72,36 L90,36 Q92,36 92,34 L92,33 Q92,31 90,31 L72,31 Q70,31 70,33 L70,34 Q70,36 72,36 Z" />
+
+    <!-- Box stripe -->
+    <path
+        android:fillAlpha="0.2"
+        android:fillColor="#E65100"
+        android:pathData="M54,53 L108,53 L108,55.5 L54,55.5 Z" />
+
+    <!-- === "Q" ON BOX === -->
+
+    <!-- Q outer circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M81,68 m-12,0 a12,12 0,1 1,24 0 a12,12 0,1 1,-24 0" />
+
+    <!-- Q inner circle cutout -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M81,68 m-7,0 a7,7 0,1 1,14 0 a7,7 0,1 1,-14 0" />
+
+    <!-- Q tail -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M85,73 L95,85 L91,87 L82,76 Z" />
+
+
+    <!-- Box straps -->
+    <path
+        android:fillAlpha="0.4"
+        android:fillColor="#E65100"
+        android:pathData="M66,87 L70,96 L72,95 L68,87 Z" />
+    <path
+        android:fillAlpha="0.4"
+        android:fillColor="#E65100"
+        android:pathData="M90,87 L90,96 L92,96 L92,87 Z" />
+
+
+    <!-- === LOCATION PIN === -->
+
+    <!-- Pin body -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M124,38 Q124,26 132,26 Q140,26 140,38 Q140,48 132,55 Q124,48 124,38 Z" />
+
+    <!-- Pin darker half -->
+    <path
+        android:fillAlpha="0.2"
+        android:fillColor="#E65100"
+        android:pathData="M132,55 Q140,48 140,38 Q140,26 132,26 Z" />
+
+    <!-- Pin inner circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M132,37 m-5.5,0 a5.5,5.5 0,1 1,11 0 a5.5,5.5 0,1 1,-11 0" />
+
+    <!-- Pin inner dot -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M132,37 m-2.5,0 a2.5,2.5 0,1 1,5 0 a2.5,2.5 0,1 1,-5 0" />
+
+    <!-- Pin highlight -->
+    <path
+        android:fillAlpha="0.25"
+        android:fillColor="#FFFFFF"
+        android:pathData="M127,33 Q127,28 130,27 Q128,30 127.5,36 Z" />
+
+
+    <!-- === SPARKLE STARS === -->
+
+    <!-- Star 1 -->
+    <path
+        android:fillAlpha="0.5"
+        android:fillColor="#FF6D00"
+        android:pathData="M152,44 L153.2,48 L157,49.2 L153.2,50.4 L152,54.2 L150.8,50.4 L147,49.2 L150.8,48 Z" />
+
+    <!-- Star 2 -->
+    <path
+        android:fillAlpha="0.35"
+        android:fillColor="#FF8F00"
+        android:pathData="M158,60 L158.6,62 L160.5,62.5 L158.6,63 L158,65 L157.4,63 L155.5,62.5 L157.4,62 Z" />
+
+    <!-- Star 3 -->
+    <path
+        android:fillAlpha="0.3"
+        android:fillColor="#FFA000"
+        android:pathData="M36,56 L36.5,57.5 L38,58 L36.5,58.5 L36,60 L35.5,58.5 L34,58 L35.5,57.5 Z" />
+
+
+    <!-- === EXHAUST === -->
+
+    <path
+        android:fillAlpha="0.45"
+        android:fillColor="#E65100"
+        android:pathData="M50,115 L46,119 L47.5,120.5 L51.5,116.5 Z" />
+
+</vector>

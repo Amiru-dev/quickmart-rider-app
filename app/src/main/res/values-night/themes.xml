@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+        Night theme inherits everything from the day theme.
+        Only override what needs to change for dark mode.
+        Colors are already handled by values-night/colors.xml.
+        Buttons use fixed drawables (orange gradient / outline) so no override needed.
+    -->
+    <style name="Theme.QuickMartRider" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorPrimaryDark">@color/color_primary_dark</item>
+        <item name="colorAccent">@color/color_accent</item>
+        <item name="colorOnPrimary">@color/color_text_on_primary</item>
+        <item name="colorPrimaryContainer">@color/color_surface_variant</item>
+        <item name="colorSurface">@color/color_surface</item>
+        <item name="colorOnSurface">@color/color_text_primary</item>
+        <item name="android:colorBackground">@color/color_background</item>
+        <!-- In dark mode keep status/nav bar dark -->
+        <item name="android:statusBarColor">@color/color_surface</item>
+        <item name="android:navigationBarColor">@color/color_surface</item>
+        <item name="android:windowAnimationStyle">@style/WindowAnimationStyle</item>
+        <item name="materialButtonStyle">@style/GradientButton</item>
+        <item name="materialButtonOutlinedStyle">@style/OutlineButton</item>
+    </style>
+
+    <style name="Theme.QuickMartRider.Splash" parent="Theme.QuickMartRider">
+        <item name="android:statusBarColor">@color/color_primary</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+</resources>

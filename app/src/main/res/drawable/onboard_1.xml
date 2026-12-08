@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="300dp"
+    android:viewportWidth="300"
+    android:viewportHeight="300">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#1A4CAF50"
+        android:pathData="M150,150m-120,0a120,120 0,1 1,240 0a120,120 0,1 1,-240 0" />
+
+    <!-- Outer Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M150,150m-130,0a130,130 0,1 1,260 0a130,130 0,1 1,-260 0"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.2"
+        android:strokeColor="#4CAF50" />
+
+    <!-- Road / Path -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M40,210 Q100,170 150,190 Q200,210 260,170"
+        android:strokeWidth="6"
+        android:strokeColor="#78909C"
+        android:strokeLineCap="round" />
+
+    <!-- Road dashed center line -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M60,205 Q110,172 150,188 Q190,205 240,175"
+        android:strokeWidth="1.5"
+        android:strokeColor="#B0BEC5"
+        android:strokeLineCap="round"
+        android:trimPathStart="0"
+        android:trimPathEnd="1" />
+
+    <!-- Motorcycle Body -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M130,155 L155,140 L175,140 L180,148 L170,155 Z" />
+
+    <!-- Motorcycle Seat -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M140,140 Q150,128 165,132 L155,140 Z" />
+
+    <!-- Handlebar -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M175,135 L182,128 L186,130"
+        android:strokeWidth="2.5"
+        android:strokeColor="#37474F"
+        android:strokeLineCap="round" />
+
+    <!-- Rear Wheel -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M132,162m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M132,162m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+
+    <!-- Front Wheel -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M178,162m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M178,162m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+
+    <!-- Delivery Box on Back -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M118,118 L148,118 L148,142 L118,142 Z" />
+    <path
+        android:fillColor="#F57C00"
+        android:pathData="M118,118 L148,118 L148,125 L118,125 Z" />
+
+    <!-- Box Logo Q -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M133,130m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF" />
+    <path
+        android:pathData="M136,133 L139,136"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Rider Body -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M150,130 Q148,115 152,108"
+        android:strokeWidth="3"
+        android:strokeColor="#5D4037"
+        android:strokeLineCap="round" />
+
+    <!-- Rider Head -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M152,102m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+
+    <!-- Helmet -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M145,100 Q146,90 152,88 Q158,90 159,100" />
+    <path
+        android:pathData="M144,100 L160,100"
+        android:strokeWidth="2"
+        android:strokeColor="#388E3C"
+        android:strokeLineCap="round" />
+
+    <!-- Speed Lines -->
+    <path
+        android:pathData="M105,140 L90,140"
+        android:strokeWidth="2"
+        android:strokeAlpha="0.6"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M108,148 L88,148"
+        android:strokeWidth="2"
+        android:strokeAlpha="0.4"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M105,156 L92,156"
+        android:strokeWidth="2"
+        android:strokeAlpha="0.3"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round" />
+
+    <!-- Location Pin 1 -->
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M220,95 Q220,80 230,80 Q240,80 240,95 L230,110 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M230,90m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+
+    <!-- Location Pin 2 (smaller) -->
+    <path
+        android:fillAlpha="0.7"
+        android:fillColor="#FF9800"
+        android:pathData="M80,85 Q80,75 87,75 Q94,75 94,85 L87,95 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M87,82m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+
+    <!-- Sparkle dots -->
+    <path
+        android:fillAlpha="0.5"
+        android:fillColor="#4CAF50"
+        android:pathData="M200,70m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillAlpha="0.5"
+        android:fillColor="#FF9800"
+        android:pathData="M250,120m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <path
+        android:fillAlpha="0.4"
+        android:fillColor="#4CAF50"
+        android:pathData="M60,120m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+
+    <!-- Network connection lines -->
+    <path
+        android:pathData="M87,95 L132,155"
+        android:strokeWidth="0.8"
+        android:strokeAlpha="0.3"
+        android:strokeColor="#4CAF50" />
+    <path
+        android:pathData="M230,110 L178,155"
+        android:strokeWidth="0.8"
+        android:strokeAlpha="0.3"
+        android:strokeColor="#4CAF50" />
+</vector>

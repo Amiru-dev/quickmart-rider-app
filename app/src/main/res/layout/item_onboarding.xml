@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="@color/color_background">
+
+    <ImageView
+        android:id="@+id/iv_onboard"
+        android:layout_width="260dp"
+        android:layout_height="260dp"
+        android:src="@drawable/onboard_1"
+        android:scaleType="fitCenter"
+        android:contentDescription="Onboarding"/>
+
+    <TextView
+        android:id="@+id/tv_onboard_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/color_text_primary"
+        android:gravity="center"
+        android:letterSpacing="0.01"/>
+
+    <TextView
+        android:id="@+id/tv_onboard_desc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Description"
+        android:textSize="15sp"
+        android:textColor="@color/color_text_secondary"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"/>
+
+</LinearLayout>

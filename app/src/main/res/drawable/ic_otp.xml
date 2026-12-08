@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- White Rounded Background (Circle) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,12m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+
+    <!-- Orange Phone/Device -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M17,1H7C5.9,1 5,1.9 5,3v18c0,1.1 0.9,2 2,2h10c1.1,0 2,-0.9 2,-2V3C19,1.9 18.1,1 17,1zM17,19H7V5h10V19z" />
+
+    <!-- Orange OTP Code Boxes -->
+    <path
+        android:fillColor="#FF9100"
+        android:pathData="M8,10h2v4H8z" />
+
+    <path
+        android:fillColor="#FF9100"
+        android:pathData="M11,10h2v4h-2z" />
+
+    <path
+        android:fillColor="#FF9100"
+        android:pathData="M14,10h2v4h-2z" />
+
+</vector>

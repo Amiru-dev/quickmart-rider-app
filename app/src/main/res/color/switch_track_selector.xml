@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- ONLINE -->
+    <item android:color="#4CAF50" android:state_checked="true" />  <!-- Green -->
+
+    <!-- OFFLINE -->
+    <item android:color="#BDBDBD" />  <!-- Gray -->
+
+</selector>

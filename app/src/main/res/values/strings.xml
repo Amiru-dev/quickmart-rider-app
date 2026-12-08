@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QuickMart Rider</string>
+    <string name="tagline">Your Delivery Partner</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="verify_otp">Verify OTP</string>
+    <string name="enter_otp">Enter 6-digit OTP</string>
+    <string name="otp_sent_to">OTP sent to %s</string>
+    <string name="resend_otp">Resend OTP</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="already_have_account">Already have an account?</string>
+
+    <!-- Register -->
+    <string name="create_account">Create Rider Account</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="nic_number">NIC Number</string>
+    <string name="upload_nic_front">Upload NIC Front</string>
+    <string name="upload_nic_back">Upload NIC Back</string>
+    <string name="upload_license_front">Upload License Front</string>
+    <string name="upload_license_back">Upload License Back</string>
+
+    <!-- Dashboard -->
+    <string name="youre_online">You\'re Online</string>
+    <string name="youre_offline">You\'re Offline</string>
+    <string name="active_delivery">Active Delivery</string>
+    <string name="no_active_delivery">No active delivery</string>
+    <string name="available_deliveries">Available Deliveries</string>
+    <string name="today_summary">Today\'s Summary</string>
+    <string name="earnings">Earnings</string>
+    <string name="deliveries">Deliveries</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_deliveries">Deliveries</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_earnings">Earnings</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Orders -->
+    <string name="order_number">Order #%s</string>
+    <string name="mark_picked_up">Mark as Picked Up</string>
+    <string name="mark_out_for_delivery">Mark Out for Delivery</string>
+    <string name="mark_delivered">Mark as Delivered</string>
+    <string name="call_customer">Call Customer</string>
+    <string name="navigate">Navigate</string>
+    <string name="confirm_cod">Confirm Cash Received</string>
+
+    <!-- Earnings -->
+    <string name="total_earnings">Total Earnings</string>
+    <string name="available_balance">Available Balance</string>
+    <string name="withdraw">Withdraw</string>
+    <string name="withdrawal_request">Request Withdrawal</string>
+
+    <!-- Network -->
+    <string name="no_internet">No Internet Connection</string>
+    <string name="no_internet_message">Please check your connection and try again.</string>
+    <string name="retry">Retry</string>
+
+    <!-- Tilt Verification -->
+    <string name="tilt_left">Tilt phone LEFT and hold</string>
+    <string name="tilt_right">Now tilt phone RIGHT and hold</string>
+    <string name="verification_complete">✓ Human Verification Complete!</string>
+
+    <!-- Onboarding -->
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="get_started">Accept &amp; Continue</string>
+
+    <!-- General -->
+    <string name="loading">Loading…</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="logout">Logout</string>
+    <string name="profile">Profile</string>
+    <string name="notifications">Notifications</string>
+    <string name="no_data">No data available</string>
+    <string name="currency">LKR</string>
+</resources>

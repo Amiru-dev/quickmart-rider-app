@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="300dp"
+    android:viewportWidth="300"
+    android:viewportHeight="300">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#1A9C27B0"
+        android:pathData="M150,150m-120,0a120,120 0,1 1,240 0a120,120 0,1 1,-240 0" />
+
+    <!-- Outer Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M150,150m-130,0a130,130 0,1 1,260 0a130,130 0,1 1,-260 0"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.2"
+        android:strokeColor="#9C27B0" />
+
+    <!-- Bar Chart - Bar 1 -->
+    <path
+        android:fillColor="#CE93D8"
+        android:pathData="M65,240 L65,195 Q65,190 70,190 L85,190 Q90,190 90,195 L90,240 Z" />
+
+    <!-- Bar Chart - Bar 2 -->
+    <path
+        android:fillColor="#AB47BC"
+        android:pathData="M100,240 L100,170 Q100,165 105,165 L120,165 Q125,165 125,170 L125,240 Z" />
+
+    <!-- Bar Chart - Bar 3 -->
+    <path
+        android:fillColor="#9C27B0"
+        android:pathData="M135,240 L135,145 Q135,140 140,140 L155,140 Q160,140 160,145 L160,240 Z" />
+
+    <!-- Bar Chart - Bar 4 (tallest) -->
+    <path
+        android:fillColor="#7B1FA2"
+        android:pathData="M170,240 L170,115 Q170,110 175,110 L190,110 Q195,110 195,115 L195,240 Z" />
+
+    <!-- Growth arrow on top of bars -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M77,185 L112,160 L147,135 L182,105"
+        android:strokeWidth="3"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Arrow head -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M175,112 L182,105 L178,115"
+        android:strokeWidth="3"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Bar chart growth dots -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M77,185m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M112,160m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M147,135m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M182,105m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+
+    <!-- Star 1 (large, filled) -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M230,80 L234,92 L247,92 L237,100 L240,112 L230,104 L220,112 L223,100 L213,92 L226,92 Z" />
+
+    <!-- Star 2 -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M255,130 L258,138 L266,138 L260,143 L262,151 L255,146 L248,151 L250,143 L244,138 L252,138 Z" />
+
+    <!-- Star 3 -->
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M215,55 L217,61 L223,61 L218,65 L220,71 L215,67 L210,71 L212,65 L207,61 L213,61 Z" />
+
+    <!-- Trophy / Achievement Badge -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M225,170 Q225,150 245,150 Q265,150 265,170 L265,180 Q265,195 245,200 Q225,195 225,180 Z" />
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M225,170 Q225,155 245,155 Q265,155 265,170 L265,175 Q265,185 245,188 Q225,185 225,175 Z" />
+
+    <!-- Trophy ribbon left -->
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M232,198 L225,215 L235,210 L232,198" />
+    <!-- Trophy ribbon right -->
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M258,198 L265,215 L255,210 L258,198" />
+
+    <!-- Trophy checkmark -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M237,175 L243,181 L255,168"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Percentage badge -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M55,130m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,122 L48,124 Q48,126 50,126 L50,126 Q52,126 52,124 L52,122 Q52,120 50,120 L50,120 Q48,120 48,122 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,134 L58,136 Q58,138 60,138 L60,138 Q62,138 62,136 L62,134 Q62,132 60,132 L60,132 Q58,132 58,134 Z" />
+    <path
+        android:pathData="M63,120 L47,140"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Circular progress ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M55,75m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0"
+        android:strokeWidth="3"
+        android:strokeColor="#E0E0E0" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M55,59 A16,16 0,1 1,42,82"
+        android:strokeWidth="3"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round" />
+    <!-- Progress text -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M55,75m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+
+    <!-- Sparkle particles -->
+    <path
+        android:pathData="M270,85 L270,77 M266,81 L274,81"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFC107"
+        android:strokeLineCap="round" />
+
+    <path
+        android:pathData="M40,200 L40,194 M37,197 L43,197"
+        android:strokeWidth="1.5"
+        android:strokeColor="#9C27B0"
+        android:strokeLineCap="round" />
+
+    <path
+        android:fillAlpha="0.5"
+        android:fillColor="#FF9800"
+        android:pathData="M270,200m-2,0a2,2 0,1 1,4 0a2,4 0,1 1,-4 0" />
+
+    <path
+        android:fillAlpha="0.4"
+        android:fillColor="#9C27B0"
+        android:pathData="M30,160m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+
+    <!-- X-axis line -->
+    <path
+        android:pathData="M55,240 L205,240"
+        android:strokeWidth="2"
+        android:strokeAlpha="0.3"
+        android:strokeColor="#9C27B0"
+        android:strokeLineCap="round" />
+</vector>

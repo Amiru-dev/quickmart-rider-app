@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="300dp"
+    android:viewportWidth="300"
+    android:viewportHeight="300">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#1A2196F3"
+        android:pathData="M150,150m-120,0a120,120 0,1 1,240 0a120,120 0,1 1,-240 0" />
+
+    <!-- Outer Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M150,150m-130,0a130,130 0,1 1,260 0a130,130 0,1 1,-260 0"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.2"
+        android:strokeColor="#2196F3" />
+
+    <!-- Phone Body -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M105,55 L195,55 Q205,55 205,65 L205,245 Q205,255 195,255 L105,255 Q95,255 95,245 L95,65 Q95,55 105,55 Z" />
+
+    <!-- Phone Screen -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M102,72 L198,72 L198,238 L102,238 Z" />
+
+    <!-- Map Grid Lines Horizontal -->
+    <path
+        android:pathData="M102,110 L198,110"
+        android:strokeWidth="0.5"
+        android:strokeColor="#BBDEFB" />
+    <path
+        android:pathData="M102,145 L198,145"
+        android:strokeWidth="0.5"
+        android:strokeColor="#BBDEFB" />
+    <path
+        android:pathData="M102,180 L198,180"
+        android:strokeWidth="0.5"
+        android:strokeColor="#BBDEFB" />
+    <path
+        android:pathData="M102,215 L198,215"
+        android:strokeWidth="0.5"
+        android:strokeColor="#BBDEFB" />
+
+    <!-- Map Grid Lines Vertical -->
+    <path
+        android:pathData="M130,72 L130,238"
+        android:strokeWidth="0.5"
+        android:strokeColor="#BBDEFB" />
+    <path
+        android:pathData="M160,72 L160,238"
+        android:strokeWidth="0.5"
+        android:strokeColor="#BBDEFB" />
+
+    <!-- Map Road H1 -->
+    <path
+        android:pathData="M102,125 L198,125"
+        android:strokeWidth="6"
+        android:strokeColor="#90CAF9" />
+    <!-- Map Road H2 -->
+    <path
+        android:pathData="M102,195 L198,195"
+        android:strokeWidth="5"
+        android:strokeColor="#90CAF9" />
+
+    <!-- Map Road V1 -->
+    <path
+        android:pathData="M145,72 L145,238"
+        android:strokeWidth="6"
+        android:strokeColor="#90CAF9" />
+
+    <!-- Navigation Route (blue path) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M125,220 L125,195 L145,195 L145,125 L170,125 L170,100"
+        android:strokeWidth="4"
+        android:strokeColor="#2196F3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Route glow -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M125,220 L125,195 L145,195 L145,125 L170,125 L170,100"
+        android:strokeWidth="8"
+        android:strokeAlpha="0.2"
+        android:strokeColor="#2196F3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Start Point (green dot) -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M125,220m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M125,220m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <!-- Start pulse ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M125,220m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0"
+        android:strokeWidth="1"
+        android:strokeAlpha="0.3"
+        android:strokeColor="#4CAF50" />
+
+    <!-- End Point (red pin) -->
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M170,85 Q170,72 178,72 Q186,72 186,85 L178,98 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M178,82m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+
+    <!-- Phone notch -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M135,58 L165,58 Q168,58 168,61 L168,65 Q168,68 165,68 L135,68 Q132,68 132,65 L132,61 Q132,58 135,58 Z" />
+
+    <!-- Phone bottom bar -->
+    <path
+        android:pathData="M140,248 L160,248"
+        android:strokeWidth="3"
+        android:strokeColor="#546E7A"
+        android:strokeLineCap="round" />
+
+    <!-- Compass Rose (top-left outside phone) -->
+    <path
+        android:pathData="M60,80 L60,55"
+        android:strokeWidth="2.5"
+        android:strokeColor="#F44336"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M60,80 L60,105"
+        android:strokeWidth="2.5"
+        android:strokeColor="#78909C"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M47,80 L73,80"
+        android:strokeWidth="2"
+        android:strokeColor="#78909C"
+        android:strokeLineCap="round" />
+    <!-- N label -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M55,50 L57,50 L60,54 L62,50 L64,50"
+        android:strokeWidth="1.5"
+        android:strokeColor="#F44336"
+        android:strokeLineCap="round" />
+
+    <!-- Compass circle -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M60,80m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0"
+        android:strokeWidth="1"
+        android:strokeAlpha="0.5"
+        android:strokeColor="#90A4AE" />
+
+    <!-- GPS Satellite Signal (top-right) -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M240,70m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M240,70m-12,0a12,12 0,0 0,12,-12"
+        android:strokeWidth="2"
+        android:strokeAlpha="0.5"
+        android:strokeColor="#2196F3"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M240,70m-20,0a20,20 0,0 0,20,-20"
+        android:strokeWidth="2"
+        android:strokeAlpha="0.3"
+        android:strokeColor="#2196F3"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M240,70m-28,0a28,28 0,0 0,28,-28"
+        android:strokeWidth="2"
+        android:strokeAlpha="0.15"
+        android:strokeColor="#2196F3"
+        android:strokeLineCap="round" />
+
+    <!-- Location target (bottom-right) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M245,210m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0"
+        android:strokeWidth="2"
+        android:strokeAlpha="0.6"
+        android:strokeColor="#4CAF50" />
+    <path
+        android:fillAlpha="0.6"
+        android:fillColor="#4CAF50"
+        android:pathData="M245,210m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path
+        android:pathData="M245,193 L245,198 M245,222 L245,227 M228,210 L233,210 M257,210 L262,210"
+        android:strokeWidth="2"
+        android:strokeAlpha="0.6"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round" />
+
+    <!-- Sparkles -->
+    <path
+        android:fillAlpha="0.4"
+        android:fillColor="#2196F3"
+        android:pathData="M50,190m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    <path
+        android:fillAlpha="0.4"
+        android:fillColor="#4CAF50"
+        android:pathData="M265,140m-2,0a2,2 0,1 1,4 0a2,4 0,1 1,-4 0" />
+</vector>

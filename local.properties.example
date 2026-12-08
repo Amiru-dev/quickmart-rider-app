@@ -1,0 +1,9 @@
+# Copy this file to local.properties (do not commit local.properties)
+# Android Studio automatically sets sdk.dir
+sdk.dir=YOUR_ANDROID_SDK_PATH
+
+# Google Maps & Directions API Key
+MAPS_API_KEY=YOUR_GOOGLE_MAPS_API_KEY
+
+# Backend API Base URL (10.0.2.2 for Android emulator, or your server URL)
+BASE_URL=http://10.0.2.2:8080/api/

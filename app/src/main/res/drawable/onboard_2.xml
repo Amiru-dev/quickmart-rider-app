@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="300dp"
+    android:viewportWidth="300"
+    android:viewportHeight="300">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#1AFF9800"
+        android:pathData="M150,150m-120,0a120,120 0,1 1,240 0a120,120 0,1 1,-240 0" />
+
+    <!-- Outer Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M150,150m-130,0a130,130 0,1 1,260 0a130,130 0,1 1,-260 0"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.2"
+        android:strokeColor="#FF9800" />
+
+    <!-- Wallet Body -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M85,120 L215,120 Q225,120 225,130 L225,210 Q225,220 215,220 L85,220 Q75,220 75,210 L75,130 Q75,120 85,120 Z" />
+
+    <!-- Wallet Top Flap -->
+    <path
+        android:fillColor="#795548"
+        android:pathData="M75,120 L225,120 L225,140 Q200,150 150,150 Q100,150 75,140 Z" />
+
+    <!-- Wallet Stitching -->
+    <path
+        android:pathData="M85,155 L215,155"
+        android:strokeWidth="1"
+        android:strokeAlpha="0.5"
+        android:strokeColor="#8D6E63" />
+
+    <!-- Wallet Clasp -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M140,140 L160,140 L160,150 Q155,155 150,155 Q145,155 140,150 Z" />
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M150,147m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+
+    <!-- Money Bill 1 (sticking out) -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M90,105 L175,100 Q178,100 178,103 L178,125 L88,130 Q85,130 85,127 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M132,112m-8,0a8,5 0,1 1,16 0a8,5 0,1 1,-16 0"
+        android:strokeWidth="1"
+        android:strokeColor="#43A047" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M132,112 L132,112" />
+
+    <!-- Dollar sign on bill -->
+    <path
+        android:pathData="M132,108 L132,116"
+        android:strokeWidth="1.5"
+        android:strokeColor="#43A047"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M136,109 Q132,108 130,110 Q132,112 136,111 Q132,114 129,113"
+        android:strokeWidth="1"
+        android:strokeColor="#43A047"
+        android:strokeLineCap="round" />
+
+    <!-- Money Bill 2 (sticking out more) -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M120,90 L210,88 Q213,88 213,91 L210,115 L117,117 Q114,117 114,114 Z" />
+
+    <!-- Coins Stack 1 -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M195,195m-18,0a18,10 0,1 1,36 0a18,10 0,1 1,-36 0" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M195,190m-18,0a18,10 0,1 1,36 0a18,10 0,1 1,-36 0" />
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M195,185m-18,0a18,10 0,1 1,36 0a18,10 0,1 1,-36 0" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M195,180m-18,0a18,10 0,1 1,36 0a18,10 0,1 1,-36 0" />
+
+    <!-- Coin side lines -->
+    <path
+        android:pathData="M177,180 L177,195"
+        android:strokeWidth="1"
+        android:strokeColor="#F9A825" />
+    <path
+        android:pathData="M213,180 L213,195"
+        android:strokeWidth="1"
+        android:strokeColor="#F9A825" />
+
+    <!-- Rupee symbol on coin -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M190,177 L200,177 M190,180 L200,180 M192,177 L188,185"
+        android:strokeWidth="1.5"
+        android:strokeColor="#F57F17"
+        android:strokeLineCap="round" />
+
+    <!-- Rising Graph Arrow -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M40,235 L80,205 L120,215 L160,185 L200,165"
+        android:strokeWidth="3"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Arrow head -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M192,172 L200,165 L195,175"
+        android:strokeWidth="3"
+        android:strokeColor="#4CAF50"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Graph glow area -->
+    <path
+        android:fillColor="#1A4CAF50"
+        android:pathData="M40,235 L80,205 L120,215 L160,185 L200,165 L200,235 Z" />
+
+    <!-- Floating Rupee Sign -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M235,80 L250,80 M235,86 L250,86 M237,80 L232,95"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FF9800"
+        android:strokeLineCap="round" />
+
+    <!-- Sparkles -->
+    <path
+        android:pathData="M242,70 L242,60 M237,65 L247,65"
+        android:strokeWidth="2"
+        android:strokeColor="#FFD54F"
+        android:strokeLineCap="round" />
+
+    <path
+        android:pathData="M55,100 L55,92 M51,96 L59,96"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFD54F"
+        android:strokeLineCap="round" />
+
+    <path
+        android:fillAlpha="0.4"
+        android:fillColor="#FF9800"
+        android:pathData="M260,150m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+
+    <path
+        android:fillAlpha="0.4"
+        android:fillColor="#4CAF50"
+        android:pathData="M45,160m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+</vector>
